@@ -14,7 +14,7 @@ mongoose.connect(process.env.MONGO_URI, {
   
   
   // Check if admin user already exists
-  const existingAdmin = await User.findOne({ email: 'admin@example.com' });
+  const existingAdmin = await User.findOne({ email: 'yadavtushar1877@gmail.com' });
   
   if (existingAdmin) {
     process.exit(0);
@@ -22,10 +22,10 @@ mongoose.connect(process.env.MONGO_URI, {
   
   // Create admin user
   const adminUser = new User({
-    name: 'Admin User',
-    email: 'admin@example.com',
-    passwordHash: 'admin123', // This will be hashed automatically
-    phone: '9876543210',
+    name: 'Tushar Yadav',
+    email: 'yadavtushar1877@gmail.com',
+    passwordHash: 'Rubixcube?1', // This will be hashed automatically
+    phone: '6386959379',
     isAdmin: true
   });
   
